@@ -1,0 +1,6 @@
+{
+  "name": "Neonix Hero",
+  "description": "A pixel-perfect premium hero section for Neonix, built exactly as requested with precise layout, typography, and spacing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
